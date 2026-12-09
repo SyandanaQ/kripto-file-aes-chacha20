@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Folder & file uji (bisa berisi data pribadi dan file berukuran besar)
+test/
+*.enc
+*_dekripsi*
+
+# File besar / pribadi
+*.mp4
+*.mkv
+*.avi
+*.pdf
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

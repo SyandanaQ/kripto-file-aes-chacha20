@@ -30,8 +30,8 @@ Proyek ini dibuat untuk tugas mata kuliah **Kriptografi**, Universitas Dian Nusw
 
 ```bash
 # 1. Clone repositori
-git clone https://github.com/<username>/<nama-repositori>.git
-cd <nama-repositori>
+git clone https://github.com/<SyandanaQ>/<kripto-file-aes-chacha20>.git
+cd <kripto-file-aes-chacha20>
 
 # 2. Buat virtual environment
 python -m venv venv

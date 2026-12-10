@@ -129,4 +129,4 @@ Mata Kuliah Kriptografi · Teknik Informatika · UDINUS · 2026
 
 ## Lisensi
 
-Dibuat untuk keperluan akademik. Silakan tambahkan berkas `LICENSE` (misalnya MIT) jika repositori ini akan dibuka untuk umum.
+Proyek ini dilisensikan di bawah **Lisensi MIT** - lihat berkas [LICENSE](LICENSE) untuk detail selengkapnya.
